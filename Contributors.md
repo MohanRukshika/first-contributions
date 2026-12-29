@@ -14,6 +14,7 @@ Hello Everyone
 - [mitchellplummer33-cell](https://github.com/mitchellplummer33-cell)
 - [Uday Jain](https://github.com/udayjain06)
 - [raunak2007](https://github.com/raunak2007)
+- [Mohan Rukshika](https://github.com/MohanRukshika)
 - [Mohamad Z](https://github.com/2mzya)
 - [Ujjwal Mishra](https://github.com/ujjwalmishracse)
 - [Sattvik Bhogade](https://github.com/sattvikbhogade)
@@ -5367,6 +5368,7 @@ andrewcodess
 - [AllisonMoran](https://github.com/allis)
 - [Ali Jabbar Orakzai](https://github.com/Pleasantly-Lost)
 - [Akshat Garg](https://github.com/madhavakshat123-oss)
+- [RumblinWater](https://github.com/RumblinWater)
 - [MOHAMED ARRAF](https://github.com/medoxee)
 - [M_Rizwan](https://github.com/rizwan749)
 - [Maanas Casp](https://github.com/Maanas-Casp)
@@ -10634,3 +10636,4 @@ Ardhra
 Rohit pasale my first step into open source contribution
 
 - [Aroon Kumar Maheshwari](https://github.com)
+- [Roshni](https://github.com/RSRoshni)
